@@ -1,0 +1,87 @@
+{
+  "categorias": [
+    "Florais e delicadas",
+    "Preto e cinza",
+    "Escritas e homenagens"
+  ],
+  "trabalhos": [
+    {
+      "foto": "/img/portfolio/nossa-senhora.webp",
+      "titulo": "Nossa Senhora",
+      "categoria": "Preto e cinza",
+      "destaque": true
+    },
+    {
+      "foto": "/img/portfolio/fechamento-floral.webp",
+      "titulo": "Fechamento floral",
+      "categoria": "Florais e delicadas",
+      "destaque": true
+    },
+    {
+      "foto": "/img/portfolio/leao-seja-forte.webp",
+      "titulo": "Leão com flores e frase",
+      "categoria": "Preto e cinza",
+      "destaque": true
+    },
+    {
+      "foto": "/img/portfolio/calopsitas.webp",
+      "titulo": "Calopsitas com nomes",
+      "categoria": "Escritas e homenagens",
+      "destaque": true
+    },
+    {
+      "foto": "/img/portfolio/mae-e-pai-violao.webp",
+      "titulo": "Mãe e pai, violão e frase",
+      "categoria": "Escritas e homenagens",
+      "destaque": true
+    },
+    {
+      "foto": "/img/portfolio/flor-de-lotus.webp",
+      "titulo": "Flor de lótus",
+      "categoria": "Florais e delicadas",
+      "destaque": true
+    },
+    {
+      "foto": "/img/portfolio/mae-e-filhos.webp",
+      "titulo": "Mãe e filhos",
+      "categoria": "Preto e cinza",
+      "destaque": false
+    },
+    {
+      "foto": "/img/portfolio/borboleta-floral.webp",
+      "titulo": "Borboleta floral",
+      "categoria": "Florais e delicadas",
+      "destaque": false
+    },
+    {
+      "foto": "/img/portfolio/nomes-dos-filhos.webp",
+      "titulo": "Nomes em letra cursiva",
+      "categoria": "Escritas e homenagens",
+      "destaque": false
+    },
+    {
+      "foto": "/img/portfolio/terco-e-borboleta.webp",
+      "titulo": "Terço, fé e borboleta",
+      "categoria": "Florais e delicadas",
+      "destaque": false
+    },
+    {
+      "foto": "/img/portfolio/jacare.webp",
+      "titulo": "Jacaré",
+      "categoria": "Preto e cinza",
+      "destaque": false
+    },
+    {
+      "foto": "/img/portfolio/alison.webp",
+      "titulo": "Nome em escrita fina",
+      "categoria": "Escritas e homenagens",
+      "destaque": false
+    },
+    {
+      "foto": "/img/portfolio/coracao-patinha.webp",
+      "titulo": "Coração com patinha",
+      "categoria": "Florais e delicadas",
+      "destaque": false
+    }
+  ]
+}

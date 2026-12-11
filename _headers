@@ -1,0 +1,9 @@
+/img/*
+  Cache-Control: public, max-age=2592000
+/assets/*
+  Cache-Control: public, max-age=604800
+/content/*
+  Cache-Control: no-cache
+/admin/*
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex

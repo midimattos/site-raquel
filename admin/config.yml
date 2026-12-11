@@ -1,0 +1,108 @@
+# Painel de edição do site Raquel Arte Tattoo (Sveltia CMS)
+backend:
+  name: github
+  repo: midimattos/site-raquel
+  branch: main
+  commit_messages:
+    update: "Atualiza {{path}}"
+    uploadMedia: "Envia foto {{path}}"
+    deleteMedia: "Apaga foto {{path}}"
+
+site_url: https://raquelartetattoo.pages.dev
+display_url: https://raquelartetattoo.pages.dev
+logo_url: /img/icon-180.png
+
+media_folder: /img/portfolio
+public_folder: /img/portfolio
+
+# Fotos enviadas pelo celular viram WebP leve, com no máximo 1400 px
+media_libraries:
+  all:
+    transformations:
+      raster_image:
+        format: webp
+        quality: 80
+        width: 1400
+        height: 1400
+
+collections:
+  - name: site
+    label: Site
+    icon: photo_library
+    files:
+      - name: portfolio
+        label: Portfólio (fotos dos trabalhos)
+        file: content/portfolio.json
+        fields:
+          - name: trabalhos
+            label: Trabalhos
+            label_singular: Trabalho
+            widget: list
+            add_to_top: true
+            collapsed: true
+            summary: "{{fields.titulo}} · {{fields.categoria}}"
+            hint: "O primeiro da lista aparece primeiro no site. Arraste para mudar a ordem."
+            fields:
+              - { name: foto, label: Foto, widget: image }
+              - { name: titulo, label: Título, widget: string, hint: "Ex.: Rosa no antebraço" }
+              - name: categoria
+                label: Categoria
+                widget: string
+                default: Florais e delicadas
+                hint: "Use o mesmo nome de uma categoria da lista lá embaixo, ou escreva uma nova."
+              - { name: destaque, label: Mostrar na página inicial, widget: boolean, default: false, hint: "Aparecem no máximo 6 no início." }
+          - name: categorias
+            label: Ordem das categorias
+            label_singular: Categoria
+            widget: list
+            field: { name: nome, label: Nome, widget: string }
+
+      - name: config
+        label: Agenda e contatos
+        file: content/config.json
+        fields:
+          - { name: agenda_aberta, label: Agenda aberta, widget: boolean, hint: "Desligue quando a agenda fechar." }
+          - { name: texto_agenda_aberta, label: Aviso quando a agenda está aberta, widget: string }
+          - { name: texto_agenda_fechada, label: Aviso quando a agenda está fechada, widget: string }
+          - { name: whatsapp, label: WhatsApp (só números, com 55 e DDD), widget: string }
+          - { name: instagram, label: Instagram (sem @), widget: string }
+
+      - name: promocoes
+        label: Promoções e cartelas
+        file: content/promocoes.json
+        media_folder: /img/flash
+        public_folder: /img/flash
+        fields:
+          - name: combos
+            label: Combos
+            label_singular: Combo
+            widget: list
+            summary: "{{fields.nome}}"
+            fields:
+              - { name: id, label: Código interno, widget: string, hint: "Não precisa mudar." }
+              - { name: nome, label: Nome, widget: string }
+              - { name: tamanho, label: Tamanho, widget: string }
+              - name: opcoes
+                label: Preços
+                label_singular: Preço
+                widget: list
+                summary: "{{fields.qtd}} por R$ {{fields.preco}}"
+                fields:
+                  - { name: qtd, label: Quantidade de tatuagens, widget: number, value_type: int }
+                  - { name: preco, label: Preço (R$), widget: number, value_type: int }
+                  - { name: ate, label: "Mostrar \"até\" antes da quantidade", widget: boolean, default: false, required: false }
+              - { name: descricao, label: Descrição, widget: text }
+              - { name: exemplo, label: Cartela de exemplo, widget: image, required: false }
+          - name: regras
+            label: Regras dos combos
+            widget: list
+            field: { name: regra, label: Regra, widget: string }
+          - name: cartelas
+            label: Cartelas de micro tattoos
+            label_singular: Cartela
+            widget: list
+            summary: "Cartela {{fields.id}}"
+            fields:
+              - { name: id, label: Letra, widget: string, hint: "Uma letra só: A, B, C..." }
+              - { name: foto, label: Imagem da cartela, widget: image }
+              - { name: numeros, label: Quantos desenhos numerados, widget: number, value_type: int, default: 0, hint: "Coloque 0 se os desenhos não tiverem número." }

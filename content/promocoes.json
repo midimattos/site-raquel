@@ -1,0 +1,70 @@
+{
+  "combos": [
+    {
+      "id": "minis",
+      "nome": "Combo de minis",
+      "tamanho": "até 7 cm cada",
+      "opcoes": [
+        {
+          "qtd": 4,
+          "preco": 220
+        },
+        {
+          "qtd": 6,
+          "preco": 250
+        }
+      ],
+      "descricao": "Escolha os desenhos que quiser ou traga a sua própria arte. A cartela de gatinhos é só um exemplo do tipo de traço.",
+      "exemplo": "/img/flash/gatinhos.webp"
+    },
+    {
+      "id": "micro",
+      "nome": "Combo de micro tattoos",
+      "tamanho": "até 5 cm cada",
+      "opcoes": [
+        {
+          "qtd": 10,
+          "preco": 200,
+          "ate": true
+        }
+      ],
+      "descricao": "Escolha até 10 desenhos das cartelas abaixo. Toque nos números para montar o seu pedido."
+    }
+  ],
+  "regras": [
+    "Somente traço, em tinta preta",
+    "Todas as tatuagens do combo na mesma pessoa"
+  ],
+  "cartelas": [
+    {
+      "id": "A",
+      "foto": "/img/flash/cartela-a.webp",
+      "numeros": 30
+    },
+    {
+      "id": "B",
+      "foto": "/img/flash/cartela-b.webp",
+      "numeros": 18
+    },
+    {
+      "id": "C",
+      "foto": "/img/flash/cartela-c.webp",
+      "numeros": 30
+    },
+    {
+      "id": "D",
+      "foto": "/img/flash/cartela-f.webp",
+      "numeros": 35
+    },
+    {
+      "id": "E",
+      "foto": "/img/flash/cartela-d.webp",
+      "numeros": 0
+    },
+    {
+      "id": "F",
+      "foto": "/img/flash/cartela-e.webp",
+      "numeros": 0
+    }
+  ]
+}
